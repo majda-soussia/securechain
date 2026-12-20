@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name" translatable="false">SecureChain</string>
+    <!-- Nom du fichier des préférences partagées (comme dans l'Atelier 5) -->
+    <string name="fichier_parametres" translatable="false">securechain_parametres</string>
+
+    <!-- Accueil -->
+    <string name="slogan">Vérifiez l\'origine et l\'authenticité de vos produits grâce à la blockchain</string>
+    <string name="btn_scanner">Scanner un QR code</string>
+    <string name="ou_saisir">ou saisissez l\'identifiant du produit :</string>
+    <string name="hint_product_id">Identifiant (ex : PRD-001)</string>
+    <string name="btn_verifier">Vérifier</string>
+    <string name="btn_historique">Historique des scans</string>
+    <string name="btn_acteurs">Espace acteurs</string>
+    <string name="btn_parametres">Paramètres</string>
+    <string name="scan_prompt">Placez le QR code du produit dans le cadre</string>
+
+    <!-- Produit -->
+    <string name="titre_produit">Fiche produit</string>
+    <string name="titre_historique_produit">Historique dans la blockchain</string>
+    <string name="titre_anomalies">Analyse du parcours</string>
+    <string name="btn_poser_question">Poser une question à l\'IA</string>
+    <string name="btn_rapport">Rapport de traçabilité</string>
+    <string name="chargement">Chargement…</string>
+
+    <!-- Chat -->
+    <string name="titre_chat">Assistant IA</string>
+    <string name="q_origine">Quelle est l\'origine de ce produit ?</string>
+    <string name="q_anomalies">Est-ce que son parcours présente des anomalies ?</string>
+    <string name="q_resume">Pouvez-vous résumer son historique ?</string>
+    <string name="hint_question">Votre question…</string>
+    <string name="btn_envoyer">Envoyer</string>
+
+    <!-- Rapport -->
+    <string name="titre_rapport">Rapport de traçabilité</string>
+    <string name="btn_sauvegarder">Sauvegarder</string>
+    <string name="btn_partager">Partager</string>
+    <string name="btn_regenerer">Régénérer</string>
+
+    <!-- Historique -->
+    <string name="titre_historique">Historique des scans</string>
+    <string name="btn_effacer_historique">Effacer l\'historique</string>
+    <string name="historique_vide">Aucun produit scanné pour l\'instant.</string>
+
+    <!-- Espace acteurs -->
+    <string name="titre_acteurs">Espace acteurs</string>
+    <string name="section_nouveau_produit">1. Enregistrer un nouveau produit</string>
+    <string name="hint_new_id">Identifiant unique (ex : PRD-004)</string>
+    <string name="hint_new_name">Nom du produit</string>
+    <string name="hint_new_manufacturer">Fabricant</string>
+    <string name="hint_new_origin">Origine (ville, pays)</string>
+    <string name="btn_enregistrer_produit">Enregistrer le produit</string>
+    <string name="btn_afficher_qr">Afficher son QR code</string>
+    <string name="section_nouvelle_etape">2. Ajouter une étape de la chaîne</string>
+    <string name="hint_step_product_id">Identifiant du produit</string>
+    <string name="btn_scanner_court">Scanner</string>
+    <string name="label_role">Rôle de l\'acteur :</string>
+    <string name="hint_actor">Nom de l\'acteur (entreprise)</string>
+    <string name="hint_location">Lieu</string>
+    <string name="hint_description">Description de l\'étape</string>
+    <string name="btn_enregistrer_etape">Enregistrer l\'étape dans la blockchain</string>
+
+    <!-- Paramètres -->
+    <string name="titre_parametres">Paramètres</string>
+    <string name="label_server_url">Adresse du serveur (backend FastAPI) :</string>
+    <string name="hint_server_url">http://192.168.1.10:8000</string>
+    <string name="aide_server_url">Mode local : adresse IP de votre PC sur le même Wi-Fi (commande ipconfig), port 8000.\nMode en ligne : adresse Render (https://….onrender.com).</string>
+    <string name="label_actor_key">Clé acteur (pour enregistrer dans la blockchain) :</string>
+    <string name="btn_tester">Tester la connexion</string>
+
+    <string-array name="roles">
+        <item>Fabricant</item>
+        <item>Fournisseur</item>
+        <item>Transporteur</item>
+        <item>Distributeur</item>
+    </string-array>
+</resources>

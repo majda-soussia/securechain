@@ -1,0 +1,20 @@
+# Déploiement gratuit du backend sur Render (https://render.com) : New > Blueprint
+services:
+  - type: web
+    name: securechain-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1
+      - key: RPC_URL          # vide = blockchain simulée (gratuit, sans configuration)
+        value: ""
+      - key: GROQ_API_KEY     # à saisir dans le tableau de bord Render
+        sync: false
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: ACTOR_KEY
+        value: securechain2026

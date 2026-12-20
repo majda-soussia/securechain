@@ -1,0 +1,9 @@
+// À AJOUTER dans  Gradle Scripts > build.gradle.kts (Module :app)
+// à l'intérieur du bloc  dependencies { ... }  existant (garde les autres lignes) :
+
+    // Scanner de QR code (caméra)
+    implementation("com.journeyapps:zxing-android-embedded:4.3.0")
+
+// Vérifie aussi, dans le bloc  defaultConfig { ... } :
+//     minSdk = 24
+// Puis clique sur "Sync Now".

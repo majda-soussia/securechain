@@ -1,0 +1,9 @@
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+web3[tester]==8.0.0
+eth-tester==0.14.0b1
+py-evm==0.12.1b1
+httpx==0.29.0
+python-dotenv==1.2.4
+qrcode[pil]==8.2
+tzdata

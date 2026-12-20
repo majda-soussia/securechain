@@ -1,0 +1,17 @@
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+blockchain/.env
+node_modules/
+blockchain/node_modules/
+blockchain/cache/
+blockchain/artifacts/
+android/.gradle/
+android/build/
+android/app/build/
+*.iml
+.idea/
+local.properties
