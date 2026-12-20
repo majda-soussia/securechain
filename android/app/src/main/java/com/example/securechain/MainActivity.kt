@@ -74,8 +74,8 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        // L'adresse a pu changer dans Paramètres
-        tvServer.text = "Serveur : ${SettingsActivity.getServerUrl(this)}"
+        val url = SettingsActivity.getServerUrl(this)
+        tvServer.text = if (url.isEmpty()) "Serveur : non configuré" else "Serveur : $url"
     }
 
     private fun onScanClick(view: View) {

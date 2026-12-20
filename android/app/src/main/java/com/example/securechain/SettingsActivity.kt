@@ -23,7 +23,7 @@ class SettingsActivity : AppCompatActivity() {
     companion object {
         const val STR_URL = "SERVER_URL"
         const val STR_ACTOR_KEY = "ACTOR_KEY"
-        const val DEFAULT_URL = "http://192.168.1.10:8000"
+        const val DEFAULT_URL = ""
         const val DEFAULT_ACTOR_KEY = "securechain2026"
 
         private fun prefs(context: Context): SharedPreferences =
