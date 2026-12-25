@@ -34,10 +34,10 @@ Le consommateur **scanne le QR code** d'un produit avec son téléphone. Il voit
 
 | QR code | Produit | Résultat attendu |
 |---|---|---|
-| `PRD-001` | Huile d'olive extra vierge (Sfax) | ✅ **Authentique** : parcours complet et cohérent |
-| `PRD-002` | Dattes Deglet Nour (Tozeur) | ⚠️ **À vérifier** : étapes dans le désordre et délai de 60 jours |
-| `PRD-003` | Harissa traditionnelle (Nabeul) | 🕓 **Incomplet** : seule l'étape Fabricant est enregistrée |
-| `FAKE-999` | — | ❌ **Inconnu** : absent de la blockchain, contrefaçon possible |
+| `PRD-001` | Huile d'olive extra vierge (Sfax) | **Authentique** : parcours complet et cohérent |
+| `PRD-002` | Dattes Deglet Nour (Tozeur) |  **À vérifier** : étapes dans le désordre et délai de 60 jours |
+| `PRD-003` | Harissa traditionnelle (Nabeul) |  **Incomplet** : seule l'étape Fabricant est enregistrée |
+| `FAKE-999` | — |  **Inconnu** : absent de la blockchain, contrefaçon possible |
 
 ---
 
@@ -96,7 +96,7 @@ python -m app.seed
 
 Dans `.env`, garde `RPC_URL=http://127.0.0.1:8545` et `NETWORK_NAME=localhost`.
 
-> ⚠️ Chaque fois que tu fermes `npm run node`, la blockchain locale est effacée. Il faut alors refaire `npm run deploy:local` puis `python -m app.seed`.
+>  Chaque fois que tu fermes `npm run node`, la blockchain locale est effacée. Il faut alors refaire `npm run deploy:local` puis `python -m app.seed`.
 
 Pour lancer les tests du smart contract : `npm test`.
 
@@ -179,7 +179,7 @@ Ensuite, fais *Build → Rebuild Project*. Si des fichiers apparaissent en rouge
 
 1. Sur le téléphone : *Paramètres → À propos → Numéro de build* (appuie 7 fois), puis *Options pour les développeurs → Débogage USB* (Atelier 1).
 2. Branche le téléphone (ou appaire-le en Wi-Fi), choisis-le en haut d'Android Studio, puis clique sur **Run ▶**.
-3. Dans l'appli, ouvre **Paramètres** et saisis l'adresse du serveur : `http://192.168.1.15:8000` (ton IP) ou l'adresse Render. Clique ensuite sur **Tester la connexion** : tu dois voir ✅.
+3. Dans l'appli, ouvre **Paramètres** et saisis l'adresse du serveur : `http://192.168.1.15:8000` (ton IP) ou l'adresse Render. Clique ensuite sur **Tester la connexion** : tu dois voir .
 
 Pour garder l'appli sur le téléphone : *Build → Generate Signed App Bundle / APK → APK* (Atelier 1).
 
@@ -189,11 +189,11 @@ Pour garder l'appli sur le téléphone : *Build → Generate Signed App Bundle /
 
 Affiche `qrcodes_demo/planche_qrcodes.png` sur l'écran du PC, ou imprime-la.
 
-1. **Scanner `PRD-001`** → ✅ Produit authentique, avec les 4 étapes de l'historique lues dans la blockchain.
+1. **Scanner `PRD-001`** →  Produit authentique, avec les 4 étapes de l'historique lues dans la blockchain.
 2. **Poser une question à l'IA** → « Quelle est l'origine de ce produit ? ».
-3. **Scanner `PRD-002`** → ⚠️ Anomalies. Demande à l'IA « Est-ce que son parcours présente des anomalies ? ».
+3. **Scanner `PRD-002`** →  Anomalies. Demande à l'IA « Est-ce que son parcours présente des anomalies ? ».
 4. **Rapport de traçabilité** → **Sauvegarder** (fichier) puis **Partager** (WhatsApp ou Gmail).
-5. **Scanner `FAKE-999`** → ❌ Produit inconnu, contrefaçon possible.
+5. **Scanner `FAKE-999`** →  Produit inconnu, contrefaçon possible.
 6. **Espace acteurs** :
    - enregistre `PRD-004` (le QR code s'affiche), puis ajoute l'étape *Fabricant* : une transaction est écrite dans la blockchain ;
    - scanne `PRD-004` : le nouveau produit et son étape apparaissent.
